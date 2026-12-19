@@ -1,0 +1,52 @@
+body.cinui-active #scene-controls,
+body.cinui-active #scene-navigation,
+body.cinui-active #ui-right,
+body.cinui-active #sidebar,
+body.cinui-active #hotbar,
+body.cinui-active #players {
+  transition: opacity var(--cinui-duration, 0.3s) ease !important;
+}
+
+body.cinui-active[data-cinui-controls="always-hide"] #scene-controls,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-controls="bm"] #scene-controls,
+body.cinui-active[data-cinui-navigation="always-hide"] #scene-navigation,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-navigation="bm"] #scene-navigation,
+body.cinui-active[data-cinui-sidebar="always-hide"] #ui-right,
+body.cinui-active[data-cinui-sidebar="always-hide"] #sidebar,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-sidebar="bm"] #ui-right,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-sidebar="bm"] #sidebar,
+body.cinui-active[data-cinui-hotbar="always-hide"] #hotbar,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-hotbar="bm"] #hotbar,
+body.cinui-active[data-cinui-players="always-hide"] #players,
+body.cinui-active:not(.cinui-show-bm)[data-cinui-players="bm"] #players {
+  --ui-fade-opacity: 0 !important;
+  opacity: 0 !important;
+}
+
+body.cinui-active.cinui-hover-reveal #scene-controls:hover,
+body.cinui-active.cinui-hover-reveal #scene-navigation:hover,
+body.cinui-active.cinui-hover-reveal #ui-right:hover,
+body.cinui-active.cinui-hover-reveal #sidebar:hover,
+body.cinui-active.cinui-hover-reveal #hotbar:hover,
+body.cinui-active.cinui-hover-reveal #players:hover {
+  --ui-fade-opacity: 1 !important;
+  opacity: 1 !important;
+}
+
+body.cinui-active[data-cinui-controls="visible"] #scene-controls,
+body.cinui-active.cinui-show-bm[data-cinui-controls="bm"] #scene-controls,
+body.cinui-active[data-cinui-navigation="visible"] #scene-navigation,
+body.cinui-active.cinui-show-bm[data-cinui-navigation="bm"] #scene-navigation,
+body.cinui-active[data-cinui-sidebar="visible"] #ui-right,
+body.cinui-active[data-cinui-sidebar="visible"] #sidebar,
+body.cinui-active[data-cinui-sidebar="visible"] #sidebar-content,
+body.cinui-active.cinui-show-bm[data-cinui-sidebar="bm"] #ui-right,
+body.cinui-active.cinui-show-bm[data-cinui-sidebar="bm"] #sidebar,
+body.cinui-active.cinui-show-bm[data-cinui-sidebar="bm"] #sidebar-content,
+body.cinui-active[data-cinui-hotbar="visible"] #hotbar,
+body.cinui-active.cinui-show-bm[data-cinui-hotbar="bm"] #hotbar,
+body.cinui-active[data-cinui-players="visible"] #players,
+body.cinui-active.cinui-show-bm[data-cinui-players="bm"] #players {
+  --ui-fade-opacity: 1 !important;
+  opacity: 1 !important;
+}
